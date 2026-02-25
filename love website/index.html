@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>WILL YOU BE MY BABY MAMA? ❤️</title>
+    <link rel="stylesheet" 
+    href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>WILL YOU BE MY BABY MAMA? 💖</h1>
+
+        <div class="buttons">
+            <button class="yes-btn" onclick="sayYes()">Yes 💕</button>
+            <button class="no-btn" onmouseover="moveNo()">No 😜</button>
+        </div>
+
+        <h2 id="response"></h2>
+    </div>
+
+<script>
+function sayYes() {
+    document.getElementById("response").innerHTML = 
+    "I knew it !!! You always wanted my seed,but no worries my kasungwa.I always know that you are going to be the best and an amazing mother.Always praying that they may ressemble there mother because i never want to get tired of that cute face there mum has.I'll always love you my wife 💍❤️";
+}
+
+function moveNo() {
+    const noBtn = document.querySelector(".no-btn");
+    const x = Math.random() * (window.innerWidth - 100);
+    const y = Math.random() * (window.innerHeight - 100);
+
+    noBtn.style.position = "absolute";
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
